@@ -8,7 +8,7 @@ An English fan translation of **GUN-KATANA -Non Human Killer-** (銃刀, Black C
 
 **Version 1.0** · about 28,700 script entries (story, choices, system messages), all menus and the config tool, item, ability, skill, achievement and mission text, and about 200 interface images.
 
-The whole game is translated, and I play-tested it with the patch for about 35 hours. If something still looks wrong, please report it with a screenshot.
+The whole game is translated, and I play-tested it with the patch for about 35 hours. This is a dark and gritty game, as you'd expect from Black Cyc. It has plenty of action sequences (after your first ending, you can skip story battles on later playthroughs), but don't go into it expecting CoD Zombies.
 
 ## What's in it
 
@@ -19,7 +19,7 @@ The whole game is translated, and I play-tested it with the patch for about 35 h
 - **The game's manual** (`manual\index.htm` in the game folder), translated, with new screenshots of the English game.
 - **Subtitles** for the voiced speeches at the end of the NON-HUMAN ending, which have no text box in the original, and for the opening movie's song.
 - **Half-width English.** The engine only drew full-width characters, so English ran double-spaced; the patch draws normal half-width letters.
-- **Walkthrough** (`GUN-KATANA Walkthrough.pdf` in the zip): every ending, the story game overs, the three Sacred Treasures and the optional bosses. It names events and endings, so I recommend it only after your first ending.
+- **Walkthrough** (`GUN-KATANA Walkthrough.pdf` in the zip): every ending, the story game overs, the three Sacred Treasures and the optional bosses. It names events and endings, so I recommend it only after your first ending. I made this myself.
 
 Still in Japanese: the support-character cards (each already shows the name in romaji).
 
