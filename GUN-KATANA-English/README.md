@@ -8,7 +8,7 @@ An English fan translation of **GUN-KATANA -Non Human Killer-** (銃刀, Black C
 
 **Version 1.0** · about 28,700 script entries (story, choices, system messages), all menus and the config tool, item, ability, skill, achievement and mission text, and about 200 interface images.
 
-The whole game is translated, and I play-tested it with the patch for about 35 hours. This is a dark and gritty game, as you'd expect from Black Cyc. It has plenty of action sequences (after your first ending, you can skip story battles on later playthroughs), but don't go into it expecting CoD Zombies.
+The whole game is translated, and I play-tested it with the patch for about 35 hours. This is a dark and gritty game, as you'd expect from Black Cyc. It has plenty of action gameplay sequences (after your first ending, you can skip story battles on later playthroughs), but don't go into it expecting CoD Zombies.
 
 ## What's in it
 
