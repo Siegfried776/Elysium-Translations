@@ -1,0 +1,25 @@
+Evil Girls Party! - English retranslation 1.0
+==================================================
+
+What's included: English retranslation
+
+Requirements
+- The game, version Steam build 23521479 (censored or with the 18+ patch). The installer checks every file first and changes nothing if they don't match.
+
+Install
+1. Extract the zip (right-click > Extract All). Don't run install.bat from inside the zip.
+   Copy the "EGP English Retranslation" folder into the game folder, next to "Game.exe".
+   An extra folder level in between is fine; the installer looks a few folders up.
+2. Double-click install.bat inside that folder. It checks the game files, makes backups, then patches.
+3. Choose English in the game's language options, then restart the game.
+
+Install order: Steam update -> 18+ patch (optional) -> this patch.
+Run install.bat again after a Steam update or "Verify integrity of game files".
+
+Uninstall
+- Double-click uninstall.bat. The original files come back from the backup folder, and files the patch added are removed.
+
+Notes
+- Keep the "EGP English Retranslation" folder: it holds the backups the uninstaller needs.
+- If the game is updated, the patch may stop matching; a new patch version is then needed.
+- The patch contains no game files, only differences that apply to your own copy.

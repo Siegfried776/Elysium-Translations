@@ -9,6 +9,7 @@ Game translation projects by **Siegfried776**: new English translations and tran
 | [LostMaria -The Nameless Flower- — English Translation](Lost-Maria-English/) | LostMaria -名もなき花- ([BOOTH](https://luciferbrand.booth.pm/items/4591083)) | 1.1.1 | [Download](../../releases/tag/lostmaria-v1.1.1) |
 | [Great Wall March FA — English Translation](Great-Wall-March-FA-English/) | グレートウォール行進曲FA ([DLsite](https://www.dlsite.com/home/work/=/product_id/RJ277619.html)) | 1.1 | [Download](../../releases/tag/gwm-v1.1) |
 | [GUN-KATANA -Non Human Killer- — English Translation](GUN-KATANA-English/) | 銃刀 GUN-KATANA ([vndb](https://vndb.org/v300)), 18+ | 1.0 | [Download](../../releases/tag/gunkatana-v1.0) |
+| [Evil Girls Party! — English Retranslation](Evil-Girls-Party-Retranslation/) | イビルガールズパーティー！ ([Steam](https://store.steampowered.com/app/4142570/)) | 1.0 | [Download](../../releases/tag/egp-v1.0) |
 
 ## About
 
@@ -21,6 +22,10 @@ You may also call me "The Great Purger of Ellipses".
 ## Players
 
 Download the zip for your game from the [Releases](../../releases) page and follow the install steps in that project's README. You need to own the game. The patches contain no game files.
+
+## Contact
+
+Questions, suggestions, love mail? E-mail siegfried776elysium+contact@gmail.com. Bug reports go to [Issues](../../issues), so others can see what's already reported.
 
 ## How these were made
 
