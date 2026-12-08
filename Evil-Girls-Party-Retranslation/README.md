@@ -31,7 +31,7 @@ A new English translation of **Evil Girls Party!** (イビルガールズパー�
 - Independent AI meaning review of every AI-translated line against the Japanese, after the editing pass
 - Blind A/B test on 100 message boxes against the official English, three AI reviewers: this translation preferred in 270 of 300 votes, the official in 7, the rest equal
 - Automated checks: box fitting with the game's own font and wrapping, control codes, names, leftover Japanese
-- Full play-through by me (about 25 hours, to the ending); all 178 reports, questions and requests handled
+- Full play-through by me (about 33 hours); all 178 reports, questions and requests handled
 
 Found overflowing text, an odd line break or a wrong line? Please report it with a screenshot.
 
