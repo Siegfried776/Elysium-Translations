@@ -54,6 +54,10 @@ The installer backs up your original files to `HAZ Retranslation Patch\backup` f
 
 This is an unofficial fan translation, not affiliated with or endorsed by Winking. You need to own the game. The patch contains no game files. It holds only the new English text and the instructions for where it goes in the files you already have.
 
+## License
+
+The English text and translated images of this patch are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): you may share and build on them with credit to Siegfried776, not for commercial use, and anything based on them must carry the same license. If you want to port, repack or build on this translation, please get in touch first: siegfried776elysium+contact@gmail.com. I'd like to know where it goes, and I can often help. The tools are under the MIT License (`LICENSE`).
+
 ## Credits
 
 - Translation, editing, review and tools: Claude Opus 5.5 (Anthropic).

@@ -62,6 +62,10 @@ The installer checks every file's hash, refuses files it doesn't recognize, back
 
 Unofficial fan translation, not affiliated with or endorsed by Project FW or BokiBoki Games. You need to own the game. The patch ships no game files: changed files are binary diffs that only apply to your own copy.
 
+## License
+
+The English text and translated images of this patch are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): you may share and build on them with credit to Siegfried776, not for commercial use, and anything based on them must carry the same license. If you want to port, repack or build on this translation, please get in touch first: siegfried776elysium+contact@gmail.com. I'd like to know where it goes, and I can often help. The tools are under the MIT License (`LICENSE`).
+
 ## Credits
 
 - **Evil Girls Party!** © Project FW (まーしゅ), published on Steam by BokiBoki Games

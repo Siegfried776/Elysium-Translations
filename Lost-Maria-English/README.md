@@ -72,6 +72,10 @@ Pure-Python tools for RPG Maker 2000 games (Python 3.9+; Pillow and fontTools fo
 
 This is an unofficial fan translation. LostMaria's creator kindly reviewed the patch, corrected many of its images, and links to it from the official BOOTH page; all rights to the game belong to its creators (LuciferBrand / ImCyan). You need to own the game; the patch only describes changes to files you already have.
 
+## License
+
+The English text and translated images of this patch are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): you may share and build on them with credit to Siegfried776, not for commercial use, and anything based on them must carry the same license. If you want to port, repack or build on this translation, please get in touch first: siegfried776elysium+contact@gmail.com. I'd like to know where it goes, and I can often help. The tools are under the MIT License (`LICENSE`).
+
 ## Credits
 
 - **LostMaria -名もなき花-:** LuciferBrand (Rova) / ImCyan.
@@ -80,4 +84,4 @@ This is an unofficial fan translation. LostMaria's creator kindly reviewed the p
 - **Image corrections for v1.21:** ImCyan.
 - [Ark Pixel Font](https://github.com/TakWolf/ark-pixel-font) (OFL-1.1), [xdelta3](https://github.com/jmacd/xdelta) (Apache-2.0); for patch v1.0.x also [EasyRPG Player](https://github.com/EasyRPG/Player) 0.8.1.1 (GPL-3.0) and [7-Zip](https://www.7-zip.org/) (LGPL). See `installer/THIRD_PARTY.txt`.
 
-The code in this repository is under the MIT License (`LICENSE`). Third-party software keeps its own license.
+Third-party software keeps its own license.
