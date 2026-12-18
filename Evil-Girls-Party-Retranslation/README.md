@@ -66,7 +66,7 @@ Unofficial fan translation, not affiliated with or endorsed by Project FW or Bok
 
 - **Evil Girls Party!** © Project FW (まーしゅ), published on Steam by BokiBoki Games
 - Translation, editing, review, patch tools: Claude Opus 5.5 (Anthropic)
-- Project direction, voice and creative decisions, the English of some scenes, testing and bug reports: Siegfried776
+- Project direction, voice and creative decisions, naming and terminology, the English of some scenes, play-testing, line fixes and bug reports: Siegfried776
 - Opening song lyrics in English: Siegfried776
 - Fonts: Noto Serif Bold / Bold Italic (Google, SIL Open Font License 1.1); 07LogoTypeGothic7 (fontna.com, based on M+ FONTS), with added glyphs
 - `xdelta3.exe` (in the release zip): [xdelta](https://github.com/jmacd/xdelta) 3.1.0 by Joshua MacDonald, Apache License 2.0

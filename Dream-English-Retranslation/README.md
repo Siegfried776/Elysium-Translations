@@ -59,6 +59,6 @@ This is an unofficial fan translation, not affiliated with or endorsed by Rising
 ## Credits
 
 - Translation, editing and tools: Claude Opus 5.5 (Anthropic).
-- Project direction, style and creative decisions, playtesting and bug reports: Siegfried776.
+- Project direction, style and creative decisions, naming and terminology, play-testing, line fixes and bug reports: Siegfried776.
 - `xdelta3.exe` (in the release zip) is xdelta 3.1.0 by Joshua MacDonald, Apache License 2.0.
 - [UnityPy](https://github.com/K0lb3/UnityPy) for reading and writing Unity assets.

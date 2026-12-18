@@ -80,7 +80,7 @@ Unofficial fan translation, not affiliated with or endorsed by Project FW. You n
 
 - **Great Wall March FA** © 2019–2020 Project FW (まーしゅ)
 - Translation, editing, review, patch tools: Claude Opus 5.5 (Anthropic)
-- Project direction, voice and creative decisions, testing and bug reports: Siegfried776
+- Project direction, voice and creative decisions, naming and terminology, play-testing, line fixes and bug reports: Siegfried776
 - Opening song lyrics in English: transcribed, translated and timed by Siegfried776; shown in MV Boli, a Windows font (not included)
 - Game font: 07LogoTypeGothic7 (fontna.com, based on M+ FONTS), with added glyphs
 - `xdelta3.exe` (in the release zip): [xdelta](https://github.com/jmacd/xdelta) 3.1.0 by Joshua MacDonald, Apache License 2.0

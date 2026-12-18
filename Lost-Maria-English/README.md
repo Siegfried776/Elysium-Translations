@@ -4,7 +4,7 @@ A complete English fan translation of **LostMaria -名もなき花-** (LuciferBr
 
 > **Get the game:** buy LostMaria from the official store, [LuciferBrand on BOOTH](https://luciferbrand.booth.pm/items/4591083) (666 JPY). This patch contains no game files and is made for the current release (v1.21). If you bought an older version, download it again from BOOTH: your purchase includes the update. Please support the creators.
 
-> **How this was made:** translated with **Claude Opus 5.5** (AI), directed, edited and play-tested by **Siegfried776**, who set the style, made the creative calls and played the whole game to find and fix what didn't work. Claude also re-typeset the images and wrote the tools and installer.
+> **How this was made:** translated with **Claude Opus 5.5** (AI), directed and play-tested by **Siegfried776**, who set the style, made the creative calls, went over sentence structure and how the text fits the boxes, and played the whole game to find and fix what didn't work. Claude also re-typeset the images and wrote the tools and installer.
 
 **Version 1.1.1** · about 5,800 text entries (dialogue, narration, choices, menus, database) and about 550 images (menus, item and skill cards, battle screen, ending cards, staff roll, title screen), plus the game's manual.
 
@@ -76,7 +76,7 @@ This is an unofficial fan translation. LostMaria's creator kindly reviewed the p
 
 - **LostMaria -名もなき花-:** LuciferBrand (Rova) / ImCyan.
 - **Translation, editing, images and tools:** Claude Opus 5.5 (Anthropic).
-- **Project direction, style and creative decisions, play-testing and bug reports:** Siegfried776.
+- **Project direction, style and creative decisions, naming and terminology, play-testing, line fixes and bug reports:** Siegfried776.
 - **Image corrections for v1.21:** ImCyan.
 - [Ark Pixel Font](https://github.com/TakWolf/ark-pixel-font) (OFL-1.1), [xdelta3](https://github.com/jmacd/xdelta) (Apache-2.0); for patch v1.0.x also [EasyRPG Player](https://github.com/EasyRPG/Player) 0.8.1.1 (GPL-3.0) and [7-Zip](https://www.7-zip.org/) (LGPL). See `installer/THIRD_PARTY.txt`.
 

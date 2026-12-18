@@ -82,7 +82,8 @@ This is an unofficial fan translation, not affiliated with or endorsed by Black 
 
 - **GUN-KATANA -Non Human Killer-** © 2007 Black Cyc.
 - Translation, editing, review, image work and patch tools: Claude Opus 5.5 (Anthropic).
-- Project direction, voice and creative decisions, play-testing and bug reports: Siegfried776.
+- Project direction, voice and creative decisions, naming and terminology, play-testing, line fixes and bug reports: Siegfried776.
+- Walkthrough: Siegfried776.
 - Opening song translation and manual screenshots: Siegfried776. Subtitle font: [New Rocker](https://fonts.google.com/specimen/New+Rocker) by Pablo Impallari, Brenda Gallo and Rodrigo Fuenzalida, SIL Open Font License.
 - Walkthrough cover and closing page: Black Cyc's free GUN-KATANA wallpapers.
 - [dgVoodoo2](http://dege.fw.hu/) by Dege, included unmodified.

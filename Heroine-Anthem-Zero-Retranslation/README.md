@@ -57,6 +57,6 @@ This is an unofficial fan translation, not affiliated with or endorsed by Winkin
 ## Credits
 
 - Translation, editing, review and tools: Claude Opus 5.5 (Anthropic).
-- Project direction, voice and creative decisions, testing and bug reports: Siegfried776.
+- Project direction, voice and creative decisions, naming and terminology, play-testing, line fixes and bug reports: Siegfried776.
 - The original English release, whose terms are kept where they fit.
 - [UnityPy](https://github.com/K0lb3/UnityPy) for reading and writing Unity assets.
