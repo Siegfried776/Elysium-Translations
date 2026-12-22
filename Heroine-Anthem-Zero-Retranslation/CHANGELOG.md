@@ -1,5 +1,32 @@
 # Changelog
 
+## 1.1 — 2026-12-22
+
+### Translation
+
+- 316 dialogue lines revised.
+- Names and terms matched to the Heroine Anthem Zero 2 retranslation: Star Ark Maiden, Momo, JenJen, Vuvu, Phafara, Sealight, Seasun, Seamoon, Sergeant, Sheep's Milk.
+- Characters address each other by name less often, and fewer lines end in a tilde.
+- Menu wording: Gear, Quests, Weapons, Settings.
+- Menu headers and the title screen's fullscreen hint redrawn.
+
+### Bugs fixed
+
+- The last line of scrolling text is no longer cut off.
+- One of Wanin's lines showed Brandr's name.
+
+### Interface
+
+- Long equipment names show in full in the lists.
+- Item descriptions use normal letter spacing.
+
+### Installation
+
+- The patch is now a plugin and no longer replaces game files.
+- Steam's "Verify integrity of game files" no longer removes it.
+- Updating from 1.0 restores the original game files first.
+- Manual install for Steam Deck and Linux.
+
 ## 1.0 — 2026-10-05
 
 - First release: the whole script retranslated from the Traditional Chinese, covering all story dialogue, side scenes, village NPCs, tips and shop scenes.
