@@ -20,6 +20,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-This license covers the code and documentation written for this project. It does not
-cover LostMaria itself, which belongs to its creators, or the third-party software
-listed in installer/THIRD_PARTY.txt, which keeps its own license.
+This license covers the code and documentation written for this project. The English
+text and translated images are licensed under CC BY-NC-SA 4.0 (see README.md). It does
+not cover Dream itself, which belongs to its creators, or the third-party software
+listed in README.md, which keeps its own license.
